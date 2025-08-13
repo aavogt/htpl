@@ -12,6 +12,22 @@ dependencies:
   - QuickCheck
   - hspec
 
+default-extensions:
+  - BlockArguments
+  - ExtendedDefaultRules
+  - FlexibleContexts
+  - FlexibleInstances
+  - ImplicitParams
+  - MultiParamTypeClasses
+  - OverloadedLists
+  - OverloadedStrings
+  - PartialTypeSignatures
+  - QuasiQuotes
+  - ScopedTypeVariables
+
+ghc-options:
+  - -Wno-partial-type-signatures
+
 license: BSD3
 
 executable:

@@ -1,7 +1,6 @@
-{-# LANGUAGE MultiParamTypeClasses #-}
-{-# LANGUAGE OverloadedLists #-}
-{-# LANGUAGE PartialTypeSignatures #-}
 
+-- | two ways to trim a piecewise linear function
+-- TODO replace by Math.Spline.BSpile.splitBSpline
 module SegLerp where
 
 import Control.Lens

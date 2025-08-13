@@ -1,4 +1,3 @@
-{-# LANGUAGE BlockArguments #-}
 module Mirror where
 
 import Linear
