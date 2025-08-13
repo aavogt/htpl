@@ -1,0 +1,23 @@
+dependencies:
+  - base
+  - linear
+  - lens
+  - unordered-containers
+  - text
+  - transformers
+  - PyF
+  - containers
+  - glpk-hs >= 0.9
+  - doctest
+  - QuickCheck
+  - hspec
+
+license: BSD3
+
+executable:
+  main:
+    main.hs
+  source-dirs:
+    .
+    #   ghc-options:
+    #     -optl-fuse-ld=lld

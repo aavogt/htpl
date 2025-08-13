@@ -1,0 +1,36 @@
+cabal-version: 1.12
+
+-- This file has been generated from package.yaml by hpack version 0.38.1.
+--
+-- see: https://github.com/sol/hpack
+
+name:           htpl
+version:        0.0.0
+license:        BSD3
+build-type:     Simple
+
+executable htpl
+  main-is: main.hs
+  other-modules:
+      Discretize
+      Greedy
+      MinTravel
+      Mirror
+      SegLerp
+      Paths_htpl
+  hs-source-dirs:
+      ./
+  build-depends:
+      PyF
+    , QuickCheck
+    , base
+    , containers
+    , doctest
+    , glpk-hs >=0.9
+    , hspec
+    , lens
+    , linear
+    , text
+    , transformers
+    , unordered-containers
+  default-language: Haskell2010
